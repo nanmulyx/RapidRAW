@@ -3,6 +3,8 @@
     "basic": {
       "blacks": "Juodi tonai",
       "brightness": "Šviesumas",
+      "cameraMatch": "Kaip fotoaparato",
+      "cameraMatchDesc": "Naudoja paties fotoaparato JPEG šviesumą ir spalvas",
       "contrast": "Kontrastas",
       "exposure": "Ekspozicija",
       "highlights": "Šviesios sritys",
@@ -935,7 +937,13 @@
         "eraser": "Trintukas",
         "feather": "Kraštų suliejimas",
         "flow": "Srautas",
-        "size": "Teptuko dydis"
+        "flowTooltip": "Kaukę kaupia palaipsniui su kiekvienu potėpiu",
+        "mode": "Režimas",
+        "normal": "Įprastas",
+        "normalTooltip": "Piešia kaukę visu stiprumu",
+        "size": "Teptuko dydis",
+        "smart": "Išmanus",
+        "smartTooltip": "Pasirenka tik sritis, panašias į tas, per kurias piešiate"
       },
       "comingSoon": "Netrukus",
       "depthRange": {
@@ -954,7 +962,8 @@
         "grow": "Išplėsti plotą",
         "tolerance": "Tolerancija",
         "roundness": "Apvalumas",
-        "points": "Kontūras"
+        "points": "Kontūras",
+        "flow": "Srautas"
       },
       "patches": {
         "copyName": "„{{name}}“ kopija",
@@ -2142,7 +2151,7 @@
       "linear": "Tiesinis gradientas",
       "liquify": "Plastika (Liquify)",
       "luminance": "Skaistis",
-      "matchBrush": "Atitikimo teptukas",
+      "matchBrush": "Išmanusis teptukas",
       "others": "Kiti",
       "quickErase": "Greitas trynimas",
       "quickEraser": "Greitas trintukas",
@@ -2793,6 +2802,7 @@
         "video_export_frame": "Eksportuoti kadrą",
         "video_copy_adjustments": "Kopijuoti koregavimus",
         "video_paste_adjustments": "Įklijuoti koregavimus į pasirinkimą",
+        "video_paste_properties": "Įklijuoti savybes į pasirinkimą",
         "video_freeze_frame": "Sustabdyti kadrą ties atkūrimo galvute",
         "video_insert": "Įterpti aktyvią mediją ties atkūrimo galvute",
         "video_overwrite": "Perrašyti aktyvia medija ties atkūrimo galvute",
@@ -2893,6 +2903,8 @@
           "description": "Vykdo kaukes, žymėjimą ir paprastą generatyvinį pakeitimą šiame kompiuteryje.",
           "gpuAcceleration": "GPU spartinimas",
           "gpuAccelerationDesc": "Vykdo triukšmo slopinimą, kaukes, gylio žemėlapius ir žymėjimą vaizdo plokštėje. Išjunkite, jei DI funkcijos stringa ar veikia netinkamai.",
+          "objectRemoval": "DI objektų šalinimas",
+          "objectRemovalDesc": "Greitas trynimas ir bazinis objektų užpildymas taip pat pašalina šešėlius ir atspindžius bei sukuria tikroviškesnį foną. Pirmą kartą naudojant atsisiunčiama 2,7 GB, geriausiai veikia su bent 8 GB vaizdo atminties.",
           "title": "Integruotas DI"
         },
         "description": "Pasirinkite, kur veikia DI funkcijos.",
@@ -2944,6 +2956,8 @@
         "autoLensCorrectionDesc": "Ištaiso iškraipymą, chromatinę aberaciją ir vinjetavimą pagal objektyvo profilį kiekvienos nuotraukos metaduomenyse.",
         "cameraDefaults": "Numatytosios reikšmės pagal fotoaparatą",
         "cameraDefaultsDesc": "Šių fotoaparatų nuotraukos gauna savo šabloną; kiti fotoaparatai naudoja numatytąjį šabloną.",
+        "cameraMatch": "Atitikti fotoaparato vaizdą",
+        "cameraMatchDesc": "Neredaguoti RAW failai pradedami nuo fotoaparato į juos įterpto JPEG šviesumo ir spalvų.",
         "cameraPresetMissing": "Pasirinktas šablonas ištrintas, todėl šis fotoaparatas naudoja numatytąjį šabloną.",
         "description": "Nustačius numatytąsias reikšmes, RAW miniatiūros atvaizduojamos vietoj įterptų peržiūrų, todėl iš pradžių įkeliamos lėčiau.",
         "lensCorrection": "Automatinė objektyvo korekcija",
@@ -3973,6 +3987,8 @@
       "missing": "Trūksta",
       "nextFrame": "Kitas kadras",
       "paste": "Įklijuoti",
+      "pasteAllProperties": "Visos",
+      "pasteProperties": "Įklijuoti savybes",
       "playInToOut": "Leisti nuo įėjimo iki išėjimo",
       "playbackSettings": "Atkūrimo kokybė",
       "previousFrame": "Ankstesnis kadras",

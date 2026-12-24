@@ -3,6 +3,8 @@
     "basic": {
       "blacks": "Zwarttinten",
       "brightness": "Helderheid",
+      "cameraMatch": "Zoals camera",
+      "cameraMatchDesc": "Gebruikt de helderheid en kleuren van de JPEG van de camera zelf",
       "contrast": "Contrast",
       "exposure": "Belichting",
       "highlights": "Hooglichten",
@@ -839,7 +841,13 @@
         "eraser": "Gum",
         "feather": "Penseelrandvervaging",
         "flow": "Stroom",
-        "size": "Penseelgrootte"
+        "flowTooltip": "Bouwt het masker geleidelijk op met elke streek",
+        "mode": "Modus",
+        "normal": "Normaal",
+        "normalTooltip": "Schildert het masker op volle sterkte",
+        "size": "Penseelgrootte",
+        "smart": "Slim",
+        "smartTooltip": "Selecteert alleen gebieden die lijken op waar je overheen schildert"
       },
       "comingSoon": "Binnenkort beschikbaar",
       "depthRange": {
@@ -858,7 +866,8 @@
         "grow": "Groeien",
         "tolerance": "Tolerantie",
         "roundness": "Rondheid",
-        "points": "Pad"
+        "points": "Pad",
+        "flow": "Stroom"
       },
       "patches": {
         "copyName": "{{name}} kopie",
@@ -1974,7 +1983,7 @@
       "linear": "Lineair",
       "liquify": "Uitvloeien",
       "luminance": "Luminantie",
-      "matchBrush": "Overeenkomstpenseel",
+      "matchBrush": "Slim penseel",
       "others": "Overige",
       "quickErase": "Snel wissen",
       "quickEraser": "Snel wissen",
@@ -2599,6 +2608,7 @@
         "video_export_frame": "Frame exporteren",
         "video_copy_adjustments": "Aanpassingen kopiëren",
         "video_paste_adjustments": "Aanpassingen plakken op selectie",
+        "video_paste_properties": "Eigenschappen plakken op selectie",
         "video_freeze_frame": "Stilstaand beeld bij afspeelkop",
         "video_insert": "Gefocuste media invoegen bij afspeelkop",
         "video_overwrite": "Overschrijven met gefocuste media bij afspeelkop",
@@ -2699,6 +2709,8 @@
           "description": "Voert maskers, tagging en eenvoudige generatieve vervanging uit op deze computer.",
           "gpuAcceleration": "GPU-versnelling",
           "gpuAccelerationDesc": "Voert ruisonderdrukking, maskers, dieptekaarten en tagging uit op de grafische kaart. Schakel dit uit als AI-functies crashen of er verkeerd uitzien.",
+          "objectRemoval": "AI-objectverwijdering",
+          "objectRemovalDesc": "Snel wissen en basis inpainting verwijderen ook schaduwen en weerspiegelingen en bouwen een realistischere achtergrond op. Downloadt 2,7 GB bij het eerste gebruik en werkt het best met minstens 8 GB grafisch geheugen.",
           "title": "Ingebouwde AI"
         },
         "description": "Kies waar AI-functies worden uitgevoerd.",
@@ -2750,6 +2762,8 @@
         "autoLensCorrectionDesc": "Corrigeert vertekening, chromatische aberratie en vignettering met het lensprofiel uit de metadata van elke foto.",
         "cameraDefaults": "Standaardwaarden per camera",
         "cameraDefaultsDesc": "Foto's van deze camera's krijgen een eigen voorinstelling; andere camera's gebruiken de standaardvoorinstelling.",
+        "cameraMatch": "Cameralook overnemen",
+        "cameraMatchDesc": "Onbewerkte RAW-bestanden beginnen met de helderheid en kleuren van de JPEG die de camera erin heeft opgeslagen.",
         "cameraPresetMissing": "De gekozen voorinstelling is verwijderd, daarom gebruikt deze camera de standaardvoorinstelling.",
         "description": "Met standaardwaarden worden RAW-miniaturen gerenderd in plaats van ingesloten voorbeelden te gebruiken, dus ze laden eerst trager.",
         "lensCorrection": "Automatische lenscorrectie",
@@ -3745,6 +3759,8 @@
       "missing": "Ontbreekt",
       "nextFrame": "Volgend frame",
       "paste": "Plakken",
+      "pasteAllProperties": "Alle",
+      "pasteProperties": "Eigenschappen plakken",
       "playInToOut": "Afspelen van in- tot uit-punt",
       "playbackSettings": "Afspeelkwaliteit",
       "previousFrame": "Vorig frame",

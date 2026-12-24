@@ -3,6 +3,8 @@
     "basic": {
       "blacks": "Czernie",
       "brightness": "Jasność",
+      "cameraMatch": "Jak aparat",
+      "cameraMatchDesc": "Używa jasności i kolorów pliku JPEG z aparatu",
       "contrast": "Kontrast",
       "exposure": "Ekspozycja",
       "highlights": "Światła",
@@ -935,7 +937,13 @@
         "eraser": "Gumka",
         "feather": "Wtapianie pędzla",
         "flow": "Przepływ",
-        "size": "Rozmiar pędzla"
+        "flowTooltip": "Stopniowo buduje maskę z każdym pociągnięciem",
+        "mode": "Tryb",
+        "normal": "Normalny",
+        "normalTooltip": "Maluje maskę z pełną siłą",
+        "size": "Rozmiar pędzla",
+        "smart": "Smart",
+        "smartTooltip": "Zaznacza tylko obszary podobne do zamalowywanych"
       },
       "comingSoon": "Wkrótce",
       "depthRange": {
@@ -954,7 +962,8 @@
         "grow": "Rozszerzanie",
         "tolerance": "Tolerancja",
         "roundness": "Zaokrąglenie",
-        "points": "Ścieżka"
+        "points": "Ścieżka",
+        "flow": "Przepływ"
       },
       "patches": {
         "copyName": "{{name}} Kopia",
@@ -2142,7 +2151,7 @@
       "linear": "Liniowy",
       "liquify": "Skraplanie",
       "luminance": "Luminancja",
-      "matchBrush": "Pędzel dopasowania",
+      "matchBrush": "Inteligentny pędzel",
       "others": "Inne",
       "quickErase": "Szybkie wymazanie",
       "quickEraser": "Szybka gumka",
@@ -2793,6 +2802,7 @@
         "video_export_frame": "Eksportuj klatkę",
         "video_copy_adjustments": "Kopiuj ustawienia",
         "video_paste_adjustments": "Wklej ustawienia do zaznaczonych",
+        "video_paste_properties": "Wklej właściwości do zaznaczonych",
         "video_freeze_frame": "Stopklatka w miejscu głowicy",
         "video_insert": "Wstaw aktywne multimedia w miejscu głowicy",
         "video_overwrite": "Nadpisz aktywnymi multimediami w miejscu głowicy",
@@ -2893,6 +2903,8 @@
           "description": "Uruchamia maski, tagowanie i prostą generatywną zamianę na tym komputerze.",
           "gpuAcceleration": "Akceleracja GPU",
           "gpuAccelerationDesc": "Uruchamia odszumianie, maski, mapy głębi i tagowanie na karcie graficznej. Wyłącz, jeśli funkcje AI się zawieszają lub dają złe wyniki.",
+          "objectRemoval": "Usuwanie obiektów AI",
+          "objectRemovalDesc": "Szybkie wymazanie i podstawowy inpainting usuwają też cienie i odbicia oraz odtwarzają bardziej realistyczne tło. Przy pierwszym użyciu pobiera 2,7 GB i działa najlepiej z co najmniej 8 GB pamięci graficznej.",
           "title": "Wbudowane AI"
         },
         "description": "Wybierz, gdzie działają funkcje AI.",
@@ -2944,6 +2956,8 @@
         "autoLensCorrectionDesc": "Koryguje dystorsję, aberrację chromatyczną i winietowanie na podstawie profilu obiektywu w metadanych każdego zdjęcia.",
         "cameraDefaults": "Ustawienia domyślne dla aparatów",
         "cameraDefaultsDesc": "Zdjęcia z tych aparatów dostają własny preset; pozostałe aparaty używają domyślnego presetu.",
+        "cameraMatch": "Dopasuj do wyglądu z aparatu",
+        "cameraMatchDesc": "Nieedytowane pliki RAW zaczynają od jasności i kolorów pliku JPEG osadzonego w nich przez aparat.",
         "cameraPresetMissing": "Wybrany preset został usunięty, więc ten aparat używa domyślnego presetu.",
         "description": "Przy ustawieniach domyślnych miniatury RAW są renderowane zamiast używać osadzonych podglądów, więc na początku ładują się wolniej.",
         "lensCorrection": "Automatyczna korekcja obiektywu",
@@ -3973,6 +3987,8 @@
       "missing": "Brakuje",
       "nextFrame": "Następna klatka",
       "paste": "Wklej",
+      "pasteAllProperties": "Wszystkie",
+      "pasteProperties": "Wklej właściwości",
       "playInToOut": "Odtwórz od wejścia do wyjścia",
       "playbackSettings": "Jakość odtwarzania",
       "previousFrame": "Poprzednia klatka",

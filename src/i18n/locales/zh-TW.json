@@ -3,6 +3,8 @@
     "basic": {
       "blacks": "黑色",
       "brightness": "亮度",
+      "cameraMatch": "符合相機",
+      "cameraMatchDesc": "使用相機本身 JPEG 的亮度與色彩",
       "contrast": "對比",
       "exposure": "曝光",
       "highlights": "亮部",
@@ -839,7 +841,13 @@
         "eraser": "橡皮擦",
         "feather": "畫筆羽化",
         "flow": "流量",
-        "size": "畫筆大小"
+        "flowTooltip": "每一筆逐漸疊加遮罩",
+        "mode": "模式",
+        "normal": "一般",
+        "normalTooltip": "以全強度繪製遮罩",
+        "size": "畫筆大小",
+        "smart": "智慧",
+        "smartTooltip": "僅選取與塗抹區域相似的部分"
       },
       "comingSoon": "即將推出",
       "depthRange": {
@@ -858,7 +866,8 @@
         "grow": "擴張",
         "tolerance": "容差",
         "roundness": "圓度",
-        "points": "路徑"
+        "points": "路徑",
+        "flow": "流量"
       },
       "patches": {
         "copyName": "{{name}} 副本",
@@ -1951,7 +1960,7 @@
       "linear": "線性",
       "liquify": "液化",
       "luminance": "亮度",
-      "matchBrush": "匹配筆刷",
+      "matchBrush": "智慧筆刷",
       "others": "其他",
       "quickErase": "快速擦除",
       "quickEraser": "快速橡皮擦",
@@ -2576,6 +2585,7 @@
         "video_export_frame": "匯出影格",
         "video_copy_adjustments": "複製調整",
         "video_paste_adjustments": "將調整貼上至選取項目",
+        "video_paste_properties": "將屬性貼上至選取項目",
         "video_freeze_frame": "在播放磁頭處停格",
         "video_insert": "在播放磁頭處插入目前媒體",
         "video_overwrite": "在播放磁頭處以目前媒體覆寫",
@@ -2676,6 +2686,8 @@
           "description": "在這台電腦上執行遮色片、標籤和簡單的生成式取代。",
           "gpuAcceleration": "GPU 加速",
           "gpuAccelerationDesc": "在顯示卡上執行降噪、遮色片、深度圖和標籤。如果 AI 功能當機或結果異常，請關閉此選項。",
+          "objectRemoval": "AI 物件移除",
+          "objectRemovalDesc": "快速擦除和基礎影像修復會同時移除陰影和倒影，並重建更真實的背景。首次使用時下載 2.7 GB，建議顯示記憶體不低於 8 GB。",
           "title": "內建 AI"
         },
         "description": "選擇 AI 功能的執行位置。",
@@ -2727,6 +2739,8 @@
         "autoLensCorrectionDesc": "依據每張照片中繼資料中的鏡頭描述檔，校正變形、色差與暗角。",
         "cameraDefaults": "依相機設定預設值",
         "cameraDefaultsDesc": "這些相機拍攝的照片使用各自的預設集；其他相機使用預設預設集。",
+        "cameraMatch": "符合相機觀感",
+        "cameraMatchDesc": "未編輯的 RAW 檔案以相機內嵌 JPEG 的亮度與色彩作為起點。",
         "cameraPresetMissing": "所選預設集已被刪除，因此此相機使用預設預設集。",
         "description": "設定預設值後，RAW 縮圖會重新算繪而不使用內嵌預覽，因此首次載入較慢。",
         "lensCorrection": "自動鏡頭校正",
@@ -3717,6 +3731,8 @@
       "missing": "遺失",
       "nextFrame": "下一個影格",
       "paste": "貼上",
+      "pasteAllProperties": "全部",
+      "pasteProperties": "貼上屬性",
       "playInToOut": "從入點播放到出點",
       "playbackSettings": "播放品質",
       "previousFrame": "上一個影格",

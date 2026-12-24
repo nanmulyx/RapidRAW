@@ -3,6 +3,8 @@
     "basic": {
       "blacks": "Siyahlar",
       "brightness": "Parlaklık",
+      "cameraMatch": "Kameraya Uydur",
+      "cameraMatchDesc": "Kameranın kendi JPEG'inin parlaklığını ve renklerini kullanır",
       "contrast": "Kontrast",
       "exposure": "Pozlama",
       "highlights": "Vurgular",
@@ -839,7 +841,13 @@
         "eraser": "Silgi",
         "feather": "Fırça Yumuşatma",
         "flow": "Akış",
-        "size": "Fırça Boyutu"
+        "flowTooltip": "Maskeyi her fırça darbesiyle kademeli olarak oluşturur",
+        "mode": "Mod",
+        "normal": "Normal",
+        "normalTooltip": "Maskeyi tam güçle boyar",
+        "size": "Fırça Boyutu",
+        "smart": "Akıllı",
+        "smartTooltip": "Yalnızca boyadığınız yerlere benzeyen alanları seçer"
       },
       "comingSoon": "Çok Yakında",
       "depthRange": {
@@ -858,7 +866,8 @@
         "grow": "Genişlet",
         "tolerance": "Tolerans",
         "roundness": "Yuvarlaklık",
-        "points": "Yol"
+        "points": "Yol",
+        "flow": "Akış"
       },
       "patches": {
         "copyName": "{{name}} Kopyası",
@@ -1974,7 +1983,7 @@
       "linear": "Doğrusal",
       "liquify": "Sıvılaştırma",
       "luminance": "Luminans",
-      "matchBrush": "Fırçayı Eşleştir",
+      "matchBrush": "Akıllı Fırça",
       "others": "Diğerleri",
       "quickErase": "Hızlı Silme",
       "quickEraser": "Hızlı Silgi",
@@ -2599,6 +2608,7 @@
         "video_export_frame": "Kareyi Dışa Aktar",
         "video_copy_adjustments": "Ayarları Kopyala",
         "video_paste_adjustments": "Ayarları Seçime Yapıştır",
+        "video_paste_properties": "Özellikleri Seçime Yapıştır",
         "video_freeze_frame": "Oynatma Başlığında Kareyi Dondur",
         "video_insert": "Odaklı Medyayı Oynatma Başlığına Ekle",
         "video_overwrite": "Oynatma Başlığında Odaklı Medyanın Üzerine Yaz",
@@ -2699,6 +2709,8 @@
           "description": "Maskeleri, etiketlemeyi ve basit üretken değiştirmeyi bu bilgisayarda çalıştırır.",
           "gpuAcceleration": "GPU Hızlandırma",
           "gpuAccelerationDesc": "Gürültü gidermeyi, maskeleri, derinlik haritalarını ve etiketlemeyi grafik kartında çalıştırır. Yapay zekâ özellikleri çöküyor veya yanlış görünüyorsa kapatın.",
+          "objectRemoval": "Yapay Zekâ ile Nesne Silme",
+          "objectRemovalDesc": "Hızlı Silme ve temel onarım, gölgeleri ve yansımaları da siler ve daha gerçekçi bir arka plan oluşturur. İlk kullanımda 2,7 GB indirir ve en az 8 GB grafik belleğiyle en iyi şekilde çalışır.",
           "title": "Yerleşik Yapay Zekâ"
         },
         "description": "Yapay zekâ özelliklerinin nerede çalışacağını seçin.",
@@ -2750,6 +2762,8 @@
         "autoLensCorrectionDesc": "Her fotoğrafın meta verilerindeki lens profilinden distorsiyonu, kromatik sapmayı ve vinyetlemeyi düzeltir.",
         "cameraDefaults": "Kameraya Özel Varsayılanlar",
         "cameraDefaultsDesc": "Bu kameralardan gelen fotoğraflar kendi ön ayarını alır; diğer kameralar varsayılan ön ayarı kullanır.",
+        "cameraMatch": "Kamera Görünümüne Uydur",
+        "cameraMatchDesc": "Düzenlenmemiş RAW dosyaları, kameranın içlerine gömdüğü JPEG'in parlaklığı ve renkleriyle başlar.",
         "cameraPresetMissing": "Seçili ön ayar silindi, bu nedenle bu kamera varsayılan ön ayarı kullanıyor.",
         "description": "Varsayılanlar ayarlandığında RAW küçük resimleri gömülü önizlemeler yerine yeniden işlenir; bu nedenle başta daha yavaş yüklenirler.",
         "lensCorrection": "Otomatik Lens Düzeltme",
@@ -3745,6 +3759,8 @@
       "missing": "Eksik",
       "nextFrame": "Sonraki Kare",
       "paste": "Yapıştır",
+      "pasteAllProperties": "Tümü",
+      "pasteProperties": "Özellikleri Yapıştır",
       "playInToOut": "Girişten Çıkışa Oynat",
       "playbackSettings": "Oynatma Kalitesi",
       "previousFrame": "Önceki Kare",

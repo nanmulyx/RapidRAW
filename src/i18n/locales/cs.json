@@ -3,6 +3,8 @@
     "basic": {
       "blacks": "Černé",
       "brightness": "Jas",
+      "cameraMatch": "Podle fotoaparátu",
+      "cameraMatchDesc": "Použije jas a barvy vlastního JPEGu fotoaparátu",
       "contrast": "Kontrast",
       "exposure": "Expozice",
       "highlights": "Světla",
@@ -935,7 +937,13 @@
         "eraser": "Guma",
         "feather": "Prolnutí štětce",
         "flow": "Tok",
-        "size": "Velikost štětce"
+        "flowTooltip": "Buduje masku postupně s každým tahem",
+        "mode": "Režim",
+        "normal": "Normální",
+        "normalTooltip": "Maluje masku plnou silou",
+        "size": "Velikost štětce",
+        "smart": "Chytrý",
+        "smartTooltip": "Vybere jen oblasti podobné těm, přes které malujete"
       },
       "comingSoon": "Již brzy",
       "depthRange": {
@@ -954,7 +962,8 @@
         "grow": "Rozšíření",
         "tolerance": "Tolerance",
         "roundness": "Kulatost",
-        "points": "Cesta"
+        "points": "Cesta",
+        "flow": "Tok"
       },
       "patches": {
         "copyName": "{{name}} Kopie",
@@ -2142,7 +2151,7 @@
       "linear": "Lineární",
       "liquify": "Zkapalnění",
       "luminance": "Jas",
-      "matchBrush": "Štětec shody",
+      "matchBrush": "Chytrý štětec",
       "others": "Ostatní",
       "quickErase": "Rychlé vymazání",
       "quickEraser": "Rychlá guma",
@@ -2793,6 +2802,7 @@
         "video_export_frame": "Exportovat snímek",
         "video_copy_adjustments": "Kopírovat úpravy",
         "video_paste_adjustments": "Vložit úpravy do výběru",
+        "video_paste_properties": "Vložit vlastnosti do výběru",
         "video_freeze_frame": "Zmrazit snímek u přehrávací hlavy",
         "video_insert": "Vložit aktivní médium u přehrávací hlavy",
         "video_overwrite": "Přepsat aktivním médiem u přehrávací hlavy",
@@ -2893,6 +2903,8 @@
           "description": "Spouští masky, značkování a jednoduchou generativní náhradu na tomto počítači.",
           "gpuAcceleration": "Akcelerace GPU",
           "gpuAccelerationDesc": "Spouští odšumění, masky, hloubkové mapy a značkování na grafické kartě. Vypněte, pokud funkce AI padají nebo dávají chybné výsledky.",
+          "objectRemoval": "Odstranění objektů pomocí AI",
+          "objectRemovalDesc": "Rychlé vymazání a základní retuš odstraní i stíny a odrazy a vytvoří realističtější pozadí. Při prvním použití stáhne 2,7 GB a nejlépe funguje s alespoň 8 GB grafické paměti.",
           "title": "Vestavěná AI"
         },
         "description": "Vyberte, kde běží funkce AI.",
@@ -2944,6 +2956,8 @@
         "autoLensCorrectionDesc": "Opraví zkreslení, chromatickou vadu a vinětaci podle profilu objektivu v metadatech každé fotografie.",
         "cameraDefaults": "Výchozí hodnoty pro fotoaparáty",
         "cameraDefaultsDesc": "Fotografie z těchto fotoaparátů dostanou vlastní předvolbu; ostatní fotoaparáty používají výchozí předvolbu.",
+        "cameraMatch": "Přizpůsobit vzhledu fotoaparátu",
+        "cameraMatchDesc": "Neupravené soubory RAW začínají s jasem a barvami JPEGu, který do nich fotoaparát vložil.",
         "cameraPresetMissing": "Vybraná předvolba byla smazána, proto tento fotoaparát používá výchozí předvolbu.",
         "description": "S nastavenými výchozími hodnotami se miniatury RAW vykreslují místo použití vložených náhledů, takže se zpočátku načítají pomaleji.",
         "lensCorrection": "Automatická korekce objektivu",
@@ -3973,6 +3987,8 @@
       "missing": "Chybí",
       "nextFrame": "Další snímek",
       "paste": "Vložit",
+      "pasteAllProperties": "Vše",
+      "pasteProperties": "Vložit vlastnosti",
       "playInToOut": "Přehrát od vstupu po výstup",
       "playbackSettings": "Kvalita přehrávání",
       "previousFrame": "Předchozí snímek",

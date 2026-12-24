@@ -3,6 +3,8 @@
     "basic": {
       "blacks": "Svarta toner",
       "brightness": "Ljusstyrka",
+      "cameraMatch": "Som kameran",
+      "cameraMatchDesc": "Använder ljusstyrkan och färgerna i kamerans egen JPEG",
       "contrast": "Kontrast",
       "exposure": "Exponering",
       "highlights": "Högdagrar",
@@ -839,7 +841,13 @@
         "eraser": "Suddgummi",
         "feather": "Mjuk penselkant",
         "flow": "Flöde",
-        "size": "Penselstorlek"
+        "flowTooltip": "Bygger upp masken gradvis för varje drag",
+        "mode": "Läge",
+        "normal": "Normal",
+        "normalTooltip": "Målar masken med full styrka",
+        "size": "Penselstorlek",
+        "smart": "Smart",
+        "smartTooltip": "Väljer bara områden som liknar dem du målar över"
       },
       "comingSoon": "Kommer snart",
       "depthRange": {
@@ -858,7 +866,8 @@
         "grow": "Utöka",
         "tolerance": "Tolerans",
         "roundness": "Rundhet",
-        "points": "Bana"
+        "points": "Bana",
+        "flow": "Flöde"
       },
       "patches": {
         "copyName": "{{name}} kopia",
@@ -1974,7 +1983,7 @@
       "linear": "Linjär",
       "liquify": "Gör flytande",
       "luminance": "Luminans",
-      "matchBrush": "Matchningspensel",
+      "matchBrush": "Smart pensel",
       "others": "Övriga",
       "quickErase": "Snabbsudda",
       "quickEraser": "Snabbsuddgummi",
@@ -2599,6 +2608,7 @@
         "video_export_frame": "Exportera bildruta",
         "video_copy_adjustments": "Kopiera justeringar",
         "video_paste_adjustments": "Klistra in justeringar i markeringen",
+        "video_paste_properties": "Klistra in egenskaper i markeringen",
         "video_freeze_frame": "Frysbild vid spelhuvudet",
         "video_insert": "Infoga fokuserat media vid spelhuvudet",
         "video_overwrite": "Skriv över med fokuserat media vid spelhuvudet",
@@ -2699,6 +2709,8 @@
           "description": "Kör masker, taggning och enkel generativ ersättning på den här datorn.",
           "gpuAcceleration": "GPU-acceleration",
           "gpuAccelerationDesc": "Kör brusreducering, masker, djupkartor och taggning på grafikkortet. Stäng av detta om AI-funktioner kraschar eller ser fel ut.",
+          "objectRemoval": "AI-objektborttagning",
+          "objectRemovalDesc": "Snabbsuddning och enkel ifyllning tar även bort skuggor och reflektioner och bygger upp en mer realistisk bakgrund. Laddar ner 2,7 GB vid första användningen och fungerar bäst med minst 8 GB grafikminne.",
           "title": "Inbyggd AI"
         },
         "description": "Välj var AI-funktionerna körs.",
@@ -2750,6 +2762,8 @@
         "autoLensCorrectionDesc": "Korrigerar distorsion, kromatisk aberration och vinjettering med objektivprofilen i varje fotos metadata.",
         "cameraDefaults": "Kameraspecifika standardinställningar",
         "cameraDefaultsDesc": "Foton från de här kamerorna får en egen förinställning; andra kameror använder standardförinställningen.",
+        "cameraMatch": "Matcha kamerans utseende",
+        "cameraMatchDesc": "Oredigerade RAW-filer utgår från ljusstyrkan och färgerna i den JPEG som kameran bäddade in i dem.",
         "cameraPresetMissing": "Den valda förinställningen har raderats, så den här kameran använder standardförinställningen.",
         "description": "När standardinställningar har angetts renderas RAW-miniatyrerna i stället för att använda inbäddade förhandsvisningar, så de läses in långsammare första gången.",
         "lensCorrection": "Automatisk objektivkorrigering",
@@ -3745,6 +3759,8 @@
       "missing": "Saknas",
       "nextFrame": "Nästa bildruta",
       "paste": "Klistra in",
+      "pasteAllProperties": "Alla",
+      "pasteProperties": "Klistra in egenskaper",
       "playInToOut": "Spela från in- till utpunkt",
       "playbackSettings": "Uppspelningskvalitet",
       "previousFrame": "Föregående bildruta",

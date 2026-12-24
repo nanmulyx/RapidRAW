@@ -3,6 +3,8 @@
     "basic": {
       "blacks": "Blacks",
       "brightness": "Brightness",
+      "cameraMatch": "Match Camera",
+      "cameraMatchDesc": "Uses the brightness and colors of the camera's own JPEG",
       "contrast": "Contrast",
       "exposure": "Exposure",
       "highlights": "Highlights",
@@ -839,7 +841,13 @@
         "eraser": "Eraser",
         "feather": "Brush Feather",
         "flow": "Flow",
-        "size": "Brush Size"
+        "flowTooltip": "Build up the mask gradually with each stroke",
+        "mode": "Mode",
+        "normal": "Normal",
+        "normalTooltip": "Paint the mask at full strength",
+        "size": "Brush Size",
+        "smart": "Smart",
+        "smartTooltip": "Select only areas similar to where you paint"
       },
       "comingSoon": "Coming Soon",
       "depthRange": {
@@ -858,7 +866,8 @@
         "grow": "Grow",
         "tolerance": "Tolerance",
         "roundness": "Roundness",
-        "points": "Path"
+        "points": "Path",
+        "flow": "Flow"
       },
       "patches": {
         "copyName": "{{name}} Copy",
@@ -1974,7 +1983,7 @@
       "linear": "Linear",
       "liquify": "Liquify",
       "luminance": "Luminance",
-      "matchBrush": "Match Brush",
+      "matchBrush": "Smart Brush",
       "others": "Others",
       "quickErase": "Quick Erase",
       "quickEraser": "Quick Eraser",
@@ -2599,6 +2608,7 @@
         "video_export_frame": "Export Frame",
         "video_copy_adjustments": "Copy Adjustments",
         "video_paste_adjustments": "Paste Adjustments to Selection",
+        "video_paste_properties": "Paste Properties to Selection",
         "video_freeze_frame": "Freeze Frame at Playhead",
         "video_insert": "Insert Focused Media at Playhead",
         "video_overwrite": "Overwrite with Focused Media at Playhead",
@@ -2699,6 +2709,8 @@
           "description": "Runs masks, tagging and simple generative replace on this computer.",
           "gpuAcceleration": "GPU Acceleration",
           "gpuAccelerationDesc": "Runs denoise, masks, depth maps and tagging on the graphics card. Turn it off if AI features crash or look wrong.",
+          "objectRemoval": "AI Object Removal",
+          "objectRemovalDesc": "Quick Erase and basic inpainting also remove shadows and reflections and rebuild a more realistic background. Downloads 2.7 GB on first use and works best with 8 GB or more of graphics memory.",
           "title": "Built-in AI"
         },
         "description": "Choose where AI features run.",
@@ -2750,6 +2762,8 @@
         "autoLensCorrectionDesc": "Corrects distortion, chromatic aberration and vignetting from the lens profile in each photo's metadata.",
         "cameraDefaults": "Camera-Specific Defaults",
         "cameraDefaultsDesc": "Photos from these cameras get their own preset; other cameras use the default preset.",
+        "cameraMatch": "Match Camera Look",
+        "cameraMatchDesc": "Starts unedited RAW files from the brightness and colors of the JPEG the camera embedded in them.",
         "cameraPresetMissing": "The selected preset was deleted, so this camera uses the default preset.",
         "description": "With defaults set, RAW thumbnails are rendered instead of using embedded previews, so they load slower at first.",
         "lensCorrection": "Automatic Lens Correction",
@@ -3745,6 +3759,8 @@
       "missing": "Missing",
       "nextFrame": "Next Frame",
       "paste": "Paste",
+      "pasteAllProperties": "All",
+      "pasteProperties": "Paste Properties",
       "playInToOut": "Play In to Out",
       "playbackSettings": "Playback Quality",
       "previousFrame": "Previous Frame",

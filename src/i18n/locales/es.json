@@ -3,6 +3,8 @@
     "basic": {
       "blacks": "Negros",
       "brightness": "Brillo",
+      "cameraMatch": "Igualar cámara",
+      "cameraMatchDesc": "Usa el brillo y los colores del JPEG de la cámara",
       "contrast": "Contraste",
       "exposure": "Exposición",
       "highlights": "Iluminaciones",
@@ -887,7 +889,13 @@
         "eraser": "Borrador",
         "feather": "Desvanecimiento de pincel",
         "flow": "Flujo",
-        "size": "Tamaño de pincel"
+        "flowTooltip": "Construye la máscara gradualmente con cada trazo",
+        "mode": "Modo",
+        "normal": "Normal",
+        "normalTooltip": "Pinta la máscara con toda su intensidad",
+        "size": "Tamaño de pincel",
+        "smart": "Smart",
+        "smartTooltip": "Selecciona solo las zonas parecidas a las que pintas"
       },
       "comingSoon": "Próximamente",
       "depthRange": {
@@ -906,7 +914,8 @@
         "grow": "Expandir",
         "tolerance": "Tolerancia",
         "roundness": "Redondez",
-        "points": "Trazado"
+        "points": "Trazado",
+        "flow": "Flujo"
       },
       "patches": {
         "copyName": "{{name}} Copia",
@@ -2058,7 +2067,7 @@
       "linear": "Lineal",
       "liquify": "Licuar",
       "luminance": "Luminancia",
-      "matchBrush": "Pincel de coincidencia",
+      "matchBrush": "Pincel inteligente",
       "others": "Otros",
       "quickErase": "Borrado rápido",
       "quickEraser": "Borrador rápido",
@@ -2696,6 +2705,7 @@
         "video_export_frame": "Exportar fotograma",
         "video_copy_adjustments": "Copiar ajustes",
         "video_paste_adjustments": "Pegar ajustes en la selección",
+        "video_paste_properties": "Pegar propiedades en la selección",
         "video_freeze_frame": "Congelar fotograma en el cabezal de reproducción",
         "video_insert": "Insertar medio activo en el cabezal de reproducción",
         "video_overwrite": "Sobrescribir con medio activo en el cabezal de reproducción",
@@ -2796,6 +2806,8 @@
           "description": "Ejecuta máscaras, etiquetado y reemplazo generativo simple en este equipo.",
           "gpuAcceleration": "Aceleración por GPU",
           "gpuAccelerationDesc": "Ejecuta la reducción de ruido, las máscaras, los mapas de profundidad y el etiquetado en la tarjeta gráfica. Desactívala si las funciones de IA fallan o dan resultados incorrectos.",
+          "objectRemoval": "Eliminación de objetos con IA",
+          "objectRemovalDesc": "El borrado rápido y el inpainting básico también eliminan sombras y reflejos y reconstruyen un fondo más realista. Descarga 2,7 GB en el primer uso y funciona mejor con al menos 8 GB de memoria gráfica.",
           "title": "IA integrada"
         },
         "description": "Elige dónde se ejecutan las funciones de IA.",
@@ -2847,6 +2859,8 @@
         "autoLensCorrectionDesc": "Corrige la distorsión, la aberración cromática y el viñeteado con el perfil de lente de los metadatos de cada foto.",
         "cameraDefaults": "Valores predeterminados por cámara",
         "cameraDefaultsDesc": "Las fotos de estas cámaras usan su propio ajuste preestablecido; las demás cámaras usan el predeterminado.",
+        "cameraMatch": "Igualar el aspecto de la cámara",
+        "cameraMatchDesc": "Los archivos RAW sin editar parten del brillo y los colores del JPEG que la cámara incrustó en ellos.",
         "cameraPresetMissing": "El ajuste preestablecido elegido se eliminó, así que esta cámara usa el predeterminado.",
         "description": "Con valores predeterminados, las miniaturas RAW se renderizan en lugar de usar las vistas previas incrustadas, por lo que al principio cargan más despacio.",
         "lensCorrection": "Corrección automática de lente",
@@ -3859,6 +3873,8 @@
       "missing": "No encontrado",
       "nextFrame": "Siguiente fotograma",
       "paste": "Pegar",
+      "pasteAllProperties": "Todas",
+      "pasteProperties": "Pegar propiedades",
       "playInToOut": "Reproducir de entrada a salida",
       "playbackSettings": "Calidad de reproducción",
       "previousFrame": "Fotograma anterior",

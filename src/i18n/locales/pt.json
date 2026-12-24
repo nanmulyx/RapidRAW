@@ -3,6 +3,8 @@
     "basic": {
       "blacks": "Pretos",
       "brightness": "Brilho",
+      "cameraMatch": "Igualar câmara",
+      "cameraMatchDesc": "Usa o brilho e as cores do JPEG da própria câmara",
       "contrast": "Contraste",
       "exposure": "Exposição",
       "highlights": "Realces",
@@ -887,7 +889,13 @@
         "eraser": "Borracha",
         "feather": "Difusão do Pincel",
         "flow": "Fluxo",
-        "size": "Tamanho do Pincel"
+        "flowTooltip": "Constrói a máscara gradualmente a cada traço",
+        "mode": "Modo",
+        "normal": "Normal",
+        "normalTooltip": "Pinta a máscara com intensidade total",
+        "size": "Tamanho do Pincel",
+        "smart": "Smart",
+        "smartTooltip": "Seleciona apenas áreas semelhantes às que você pinta"
       },
       "comingSoon": "Em Breve",
       "depthRange": {
@@ -906,7 +914,8 @@
         "grow": "Expandir",
         "tolerance": "Tolerância",
         "roundness": "Arredondamento",
-        "points": "Traçado"
+        "points": "Traçado",
+        "flow": "Fluxo"
       },
       "patches": {
         "copyName": "Cópia de {{name}}",
@@ -2058,7 +2067,7 @@
       "linear": "Linear",
       "liquify": "Dissolver",
       "luminance": "Luminância",
-      "matchBrush": "Pincel de correspondência",
+      "matchBrush": "Pincel inteligente",
       "others": "Outros",
       "quickErase": "Apagamento Rápido",
       "quickEraser": "Borracha Rápida",
@@ -2696,6 +2705,7 @@
         "video_export_frame": "Exportar quadro",
         "video_copy_adjustments": "Copiar ajustes",
         "video_paste_adjustments": "Colar ajustes na seleção",
+        "video_paste_properties": "Colar propriedades na seleção",
         "video_freeze_frame": "Congelar quadro no indicador de reprodução",
         "video_insert": "Inserir mídia em foco no indicador de reprodução",
         "video_overwrite": "Sobrescrever com a mídia em foco no indicador de reprodução",
@@ -2796,6 +2806,8 @@
           "description": "Executa máscaras, marcação e substituição generativa simples neste computador.",
           "gpuAcceleration": "Aceleração por GPU",
           "gpuAccelerationDesc": "Executa redução de ruído, máscaras, mapas de profundidade e marcação na placa de vídeo. Desative se os recursos de IA travarem ou parecerem errados.",
+          "objectRemoval": "Remoção de objetos com IA",
+          "objectRemovalDesc": "O apagamento rápido e o preenchimento básico também removem sombras e reflexos e reconstroem um fundo mais realista. Baixa 2,7 GB no primeiro uso e funciona melhor com pelo menos 8 GB de memória gráfica.",
           "title": "IA Integrada"
         },
         "description": "Escolha onde os recursos de IA são executados.",
@@ -2847,6 +2859,8 @@
         "autoLensCorrectionDesc": "Corrige distorção, aberração cromática e vinheta com o perfil de lente nos metadados de cada foto.",
         "cameraDefaults": "Padrões por câmara",
         "cameraDefaultsDesc": "As fotos destas câmeras recebem sua própria predefinição; as outras câmeras usam a predefinição padrão.",
+        "cameraMatch": "Igualar o aspeto da câmara",
+        "cameraMatchDesc": "Os arquivos RAW não editados partem do brilho e das cores do JPEG que a câmara incorporou neles.",
         "cameraPresetMissing": "A predefinição selecionada foi excluída, então esta câmera usa a predefinição padrão.",
         "description": "Com padrões definidos, as miniaturas RAW são renderizadas em vez de usar as visualizações incorporadas, por isso carregam mais devagar no início.",
         "lensCorrection": "Correção automática de lente",
@@ -3859,6 +3873,8 @@
       "missing": "Ausente",
       "nextFrame": "Próximo quadro",
       "paste": "Colar",
+      "pasteAllProperties": "Todas",
+      "pasteProperties": "Colar propriedades",
       "playInToOut": "Reproduzir da entrada à saída",
       "playbackSettings": "Qualidade de reprodução",
       "previousFrame": "Quadro anterior",

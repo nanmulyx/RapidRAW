@@ -3,6 +3,8 @@
     "basic": {
       "blacks": "Neri",
       "brightness": "Luminosità",
+      "cameraMatch": "Come fotocamera",
+      "cameraMatchDesc": "Usa la luminosità e i colori del JPEG della fotocamera",
       "contrast": "Contrasto",
       "exposure": "Esposizione",
       "highlights": "Luci",
@@ -887,7 +889,13 @@
         "eraser": "Gomma",
         "feather": "Sfumatura Pennello",
         "flow": "Flusso",
-        "size": "Dimensione Pennello"
+        "flowTooltip": "Costruisce la maschera gradualmente a ogni tratto",
+        "mode": "Modalità",
+        "normal": "Normale",
+        "normalTooltip": "Dipinge la maschera a piena intensità",
+        "size": "Dimensione Pennello",
+        "smart": "Smart",
+        "smartTooltip": "Seleziona solo le aree simili a quelle su cui dipingi"
       },
       "comingSoon": "Prossimamente",
       "depthRange": {
@@ -906,7 +914,8 @@
         "grow": "Espandi",
         "tolerance": "Tolleranza",
         "roundness": "Arrotondamento",
-        "points": "Tracciato"
+        "points": "Tracciato",
+        "flow": "Flusso"
       },
       "patches": {
         "copyName": "{{name}} Copia",
@@ -2058,7 +2067,7 @@
       "linear": "Lineare",
       "liquify": "Fluidifica",
       "luminance": "Luminanza",
-      "matchBrush": "Pennello di corrispondenza",
+      "matchBrush": "Pennello intelligente",
       "others": "Altri",
       "quickErase": "Cancellazione Rapida",
       "quickEraser": "Gomma Rapida",
@@ -2696,6 +2705,7 @@
         "video_export_frame": "Esporta fotogramma",
         "video_copy_adjustments": "Copia regolazioni",
         "video_paste_adjustments": "Incolla regolazioni sulla selezione",
+        "video_paste_properties": "Incolla proprietà sulla selezione",
         "video_freeze_frame": "Fermo immagine all'indicatore di riproduzione",
         "video_insert": "Inserisci il media attivo all'indicatore di riproduzione",
         "video_overwrite": "Sovrascrivi con il media attivo all'indicatore di riproduzione",
@@ -2796,6 +2806,8 @@
           "description": "Esegue maschere, tagging e semplici sostituzioni generative su questo computer.",
           "gpuAcceleration": "Accelerazione GPU",
           "gpuAccelerationDesc": "Esegue riduzione del rumore, maschere, mappe di profondità e tagging sulla scheda grafica. Disattivala se le funzioni IA si bloccano o danno risultati errati.",
+          "objectRemoval": "Rimozione oggetti IA",
+          "objectRemovalDesc": "La cancellazione rapida e l'inpainting semplice rimuovono anche ombre e riflessi e ricostruiscono uno sfondo più realistico. Scarica 2,7 GB al primo utilizzo e funziona meglio con almeno 8 GB di memoria grafica.",
           "title": "AI Integrata"
         },
         "description": "Scegli dove vengono eseguite le funzioni IA.",
@@ -2847,6 +2859,8 @@
         "autoLensCorrectionDesc": "Corregge distorsione, aberrazione cromatica e vignettatura con il profilo dell'obiettivo presente nei metadati di ogni foto.",
         "cameraDefaults": "Valori predefiniti per fotocamera",
         "cameraDefaultsDesc": "Le foto di queste fotocamere ricevono un proprio preset; le altre fotocamere usano il preset predefinito.",
+        "cameraMatch": "Riprendi l'aspetto della fotocamera",
+        "cameraMatchDesc": "I file RAW non modificati partono dalla luminosità e dai colori del JPEG che la fotocamera vi ha incorporato.",
         "cameraPresetMissing": "Il preset scelto è stato eliminato, quindi questa fotocamera usa il preset predefinito.",
         "description": "Con i valori predefiniti impostati, le miniature RAW vengono generate invece di usare le anteprime incorporate, quindi all'inizio si caricano più lentamente.",
         "lensCorrection": "Correzione automatica dell'obiettivo",
@@ -3859,6 +3873,8 @@
       "missing": "Mancante",
       "nextFrame": "Fotogramma successivo",
       "paste": "Incolla",
+      "pasteAllProperties": "Tutte",
+      "pasteProperties": "Incolla proprietà",
       "playInToOut": "Riproduci da attacco a stacco",
       "playbackSettings": "Qualità di riproduzione",
       "previousFrame": "Fotogramma precedente",
